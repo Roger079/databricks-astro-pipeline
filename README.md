@@ -1,5 +1,7 @@
 # Taco Bueno | Pricing & Promotion Analytics
 
+**Team Astro** · [Technical guide and operating manual](TECHNICAL_GUIDE.md)
+
 A Databricks analytics project that transforms restaurant point-of-sale data into reliable business metrics and a foundation for pricing and promotion decisions.
 
 The project explores a central question: **Which promotions should continue, stop, or return?** It brings together reproducible data processing, financial reconciliation, an interactive dashboard, and natural-language analysis through Databricks Genie.
